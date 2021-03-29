@@ -130,4 +130,24 @@ Example for a Das2 interface on dataset:
   <Encoding>binary</Encoding>
 </AccessInformation>
 ```
+There is an <AccessURL> element in SPASE  (XSD Schema)
+```
+<xsd:complexType name="AccessURL">
+  <xsd:annotation>
+    <xsd:documentation xml:lang="en"> Attributes of the method for accessing a resource including a URL, name and description. </xsd:documentation>
+  </xsd:annotation>
+  <xsd:sequence>
+    <xsd:element name="Name" type="spase:Name" minOccurs="0" maxOccurs="1"/>
+    <xsd:element name="URL" type="spase:URL" minOccurs="1" maxOccurs="1"/>
+    <xsd:element name="Style" type="spase:Style" minOccurs="0"
+        maxOccurs="1"/>
+    <xsd:element name="ProductKey" type="spase:ProductKey" minOccurs="0"
+        maxOccurs="unbounded"/>
+    <xsd:element name="Description" type="spase:Description" minOccurs="0"
+        maxOccurs="1"/>
+    <xsd:element name="Language" type="spase:Language" minOccurs="0"
+        maxOccurs="1"/>
+</xsd:sequence>
+</xsd:complexType>
+```
 
