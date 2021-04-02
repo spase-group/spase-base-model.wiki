@@ -6,8 +6,8 @@ Coming soon.
 
 # Tasks
 
-[Adding a Naming Authority-to SPASE](wiki/Adding-a-Naming-Authority-to-SPASE)
-
+- [Writing SPASE Resource Descriptions](wiki/Writing-SPASE-Resource-Descriptions)
+- [Adding a Naming Authority-to SPASE](wiki/Adding-a-Naming-Authority-to-SPASE)
 # HAPI
 
-[Representing and Using HAPI in SPASE](wiki/representing_and_using_HAPI_in_SPASE)
+- [Representing and Using HAPI in SPASE](wiki/representing_and_using_HAPI_in_SPASE)
