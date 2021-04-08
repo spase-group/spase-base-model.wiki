@@ -2,7 +2,7 @@ Welcome to the spase-base-model wiki!
 
 # 3.0 Requirements
 
-Coming soon.
+- [Requirements with Notes](wiki/wiki/SPASE-3.0-Requirements)
 
 # Tasks
 
